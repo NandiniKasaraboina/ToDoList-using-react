@@ -1,0 +1,62 @@
+/* Page Background */
+.main-body{
+    background: linear-gradient(135deg,#4025b8,#6c63ff);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Main Card */
+.todolist-body{
+    background:white;
+    width:60%;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+.title{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* Input Section */
+.todo-task-input-div{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+/* Task List */
+.unord-edit{
+    list-style:none;
+    padding:0;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+/* Each Task Row */
+.task{
+    background:#f5f5f5;
+    padding:10px 15px;
+    border-radius:8px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Buttons */
+.buttons-edit{
+    display:flex;
+    gap:10px;
+}
+
+/* Completed Tasks Style */
+.completed-task{
+    background:#d4edda;
+    padding:10px;
+    border-radius:8px;
+}
